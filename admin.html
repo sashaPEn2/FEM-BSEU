@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CMS · ФЭМ Экспо</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>CMS для онлайн-выставки ФЭМ</h1>
+      <p>Редактируйте данные кафедр, СНИЛ и индивидуальных достижений в одном месте.</p>
+      <nav class="nav-links"><a href="index.html">На главную</a></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2 style="margin-top:0;">JSON-редактор данных</h2>
+      <p>Обновите значения и нажмите «Сохранить». После этого страницы кафедр и СНИЛ автоматически используют новые данные.</p>
+      <textarea id="json-data" rows="24"></textarea>
+      <div class="two-col" style="margin-top:10px;">
+        <button id="save-json" class="success">Сохранить</button>
+        <button id="reset-data" class="secondary">Сбросить к умолчанию</button>
+      </div>
+      <p id="status"></p>
+      <p class="note">Чтобы добавить новый СНИЛ с отдельной HTML-страницей, добавьте запись в массив <strong>snils</strong> и создайте файл <strong>snils/&lt;id&gt;.html</strong> по аналогии.</p>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
