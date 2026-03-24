@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru"><head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кафедра национальной экономики</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body data-department="national_economy">
+<header><div class="container"><h1 id="dept-name"></h1><p>Страница кафедры и её СНИЛ.</p><nav class="nav-links"><a href="../index.html">Главная</a><a href="../admin.html">CMS</a></nav></div></header>
+<main class="container">
+  <section class="card"><h3>Общий результат кафедры</h3><div class="big-number" id="dept-total"></div></section>
+  <section id="dept-metrics" class="grid section-title"></section>
+  <h2 class="section-title">Выбор СНИЛ</h2>
+  <div class="two-col">
+    <div class="card"><label for="snil-select">СНИЛ</label><select id="snil-select"></select><div id="snil-view" style="margin-top:10px;"><p class="note">Выберите СНИЛ, чтобы увидеть достижения по типам.</p></div></div>
+    <div class="card"><h3>Отдельные страницы СНИЛ</h3><ul class="list" id="snil-links"></ul></div>
+  </div>
+  <h2 class="section-title">Индивидуальные достижения (вне СНИЛ)</h2><ul id="individual-list" class="list card"></ul>
+</main>
+<script src="../data.js"></script><script src="../department.js"></script>
+</body></html>
